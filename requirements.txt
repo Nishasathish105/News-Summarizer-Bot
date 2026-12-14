@@ -3,7 +3,7 @@ gunicorn
 newspaper3k
 deep-translator
 trafilatura
-transformers
+transformers==4.57.6
 torch
 sentencepiece
 lxml_html_clean
